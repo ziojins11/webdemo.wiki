@@ -61,7 +61,7 @@ $ cd /var
 $ sudo chown -R ubuntu:ubuntu www
 $ cd /var/www/html
 $ git clone https://github.com/ziojins11/webdemo.git
-$ cd web-demo
+$ cd webdemo
 ```
 
 
