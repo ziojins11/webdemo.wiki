@@ -38,15 +38,15 @@ SSH into the instance you've just created.
 
 First of all we install the MySQL database server :
 ```
-$ sudo apt-get update
-$ sudo apt-get install mysql-server
+$ sudo yum update
+$ sudo yum install mysql-server
 $ sudo mysql_secure_installation
 ```
 
 Then we install Apache and PHP :
 ```
-$ sudo apt-get install awscli apache2 
-$ sudo apt-get install php libapache2-mod-php php-mysql php-curl php-xml php-memcached php-mbstring
+$ sudo yum install -y httpd*  
+$ sudo yum install -y php php-common php-opcache php-cli php-gd php-curl php-mysqlnd php-mysqli
 ```
 
 You might need to restart your Apache web server : 
@@ -56,13 +56,50 @@ $ sudo service apache2 restart
 
 Then clone the git repository:
 ```
-$ sudo apt-get install git
+$ sudo yum install git
 $ cd /var
-$ sudo chown -R ubuntu:ubuntu www
+$ sudo chown -R *ubuntu:ubuntu www
 $ cd /var/www/html
 $ git clone https://github.com/ziojins11/webdemo.git
 $ cd webdemo
 ```
+
+Change the ownership of folder “uploads” to “www-data” so that Apache can upload files to this folder.
+```
+$ sudo chown -R www-data:www-data uploads
+```
+
+Then we create a MySQL database and a MySQL user for our demo. In this demo, we use “webdemo” as the database name, and “user” as the MySQL username and "admin" as the password.
+
+```
+$ sudo mysql
+mysql> CREATE DATABASE webdemo;
+mysql> CREATE USER 'user'@'localhost' IDENTIFIED BY 'admin';
+mysql> GRANT ALL PRIVILEGES ON webdemo.* TO 'user'@'localhost';
+mysql> quit
+```
+
+In the code you clone from Github, we have pre-populated some demo data as examples. We use the following command to import the demo data in web_demo.sql to the web_demo database. You need to replace "user" with the username you specified in the previous step. When prompted for a password, use the "admin" you specified in the previous step.
+```
+$ cd /var/www/html/web-demo
+$ mysql -u user -p admin < web_demo.sql
+```
+
+Use a text editor to open "config.php", then change the username and password in config.php, matching the username and password you used in the above-mentioned "CREATE USER" statement.
+
+```
+// Database connection parameters
+$db_hostname = "localhost";
+$db_database = "webdemo";
+$db_username = "user";
+$db_password = "admin";
+```
+
+In your browser, browse to "http://{the ip of the HCS instance}/web-demo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
+
+
+
+
 
 
 
