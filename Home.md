@@ -32,7 +32,7 @@ In this demo, we will accomplish this goal through the following five levels:
 
 In this level, we will build a basic version with all the components deployed on one single server (HCS). The web application is developed with PHP, using Apache as the HCS web server, with MySQL as the database to store user upload information. I have prepared code here, so you just need to launch an HCS instance, carry out some basic configurations, then deploy the demo code.
 
-Login to your HCloud IaaS Console and navigate to the Cloud Server Console. Launch an HCS instance with an Ubuntu 18.04 / 20.04 / 22.04 AMI. Make sure that you allocate a public IP to your EC2 instance. In your security group settings, open port 80 for HTTP and port 22 for SSH access. After the instance becomes “running” and passes health checks, SSH into your EC2 instance to setup software dependencies and download the demo code from Github to the default web server folder:
+Login to your HCloud IaaS Console and navigate to the Cloud Server Console. Launch an HCS instance with an Centos 7.9 AMI. In your security group settings, open port 80 for HTTP and port 22 for SSH access. After the instance becomes “running” and passes health checks, SSH into your EC2 instance to setup software dependencies and download the demo code from Github to the default web server folder:
 
 
 First of all we install the MySQL database server:
