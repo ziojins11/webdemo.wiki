@@ -1,4 +1,4 @@
-[ Executive Summary ]
+[ Senario ]
 
 I would like to build a web application that can be scalable and distribute a large amount of users. I really don’t know how many users I will get so the technical specification is as many as possible. 
 
