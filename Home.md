@@ -18,11 +18,11 @@ In this demo, we will accomplish this goal through the following five levels:
 
 (1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
 
-(2) Off load user uploads to H2O (Object Storage).
+(2) Dynamically scale the size of your server fleet according to the actual traffic to your web application (HLB).
 
-(3) Dynamically scale the size of your server fleet according to the actual traffic to your web application (HLB).
+# Off load user uploads to H2O (Object Storage).
 
-(4) Implement a cache layer between the web server and the database server. (TBD?)
+# Implement a cache layer between the web server and the database server. (TBD?)
 
 <br/>
 <br/>
