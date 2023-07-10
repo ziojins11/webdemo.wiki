@@ -104,7 +104,7 @@ $db_username = "user";
 $db_password = "admin";
 ```
 
-In your browser, browse to "http://{the ip of the HCS instance}/web-demo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
+In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
 
 
 
