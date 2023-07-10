@@ -39,8 +39,18 @@ SSH into the instance you've just created.
 First of all we install the MySQL database server :
 ```
 $ sudo yum update
+$ sudo yum localinstall https://dev.mysql.com/get/mysql57-community-release-el7-11.noarch.rpm
+$ sudo rpm --import https://repo.mysql.com/RPM-GPG-KEY-mysql-2022
 $ sudo yum install mysql-server
-$ sudo mysql_secure_installation
+$ sudo systemctl start mysqld
+```
+
+```
+$ sudo awk '/temporary password/{print $11}' /var/log/mysqld.log    # 초기 비밀번호 확인
+$ mysql -u root -p
+$ SET global validate_password_policy=LOW; # 비밀번호 정책 낮추기
+$ ALTER user 'root'@'localhost' IDENTIFIED BY 'admin123';
+
 ```
 
 Then we install Apache and PHP :
