@@ -55,7 +55,7 @@ $ ALTER user 'root'@'localhost' IDENTIFIED BY 'admin123';
 Then we install Apache and PHP :
 ```
 $ sudo yum install -y httpd*  
-$ sudo yum install -y php php-common php-opcache php-cli php-gd php-curl php-mysqlnd php-mysqli
+$ sudo yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysqlnd
 ```
 
 You might need to restart your Apache web server : 
