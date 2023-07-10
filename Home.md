@@ -54,8 +54,11 @@ $ ALTER user 'root'@'localhost' IDENTIFIED BY 'admin123';
 
 Then we install Apache and PHP :
 ```
+$ sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/epel-release.rpm
+$ sudo rpm -Uvh https://mirror.webtatic.com/yum/el7/webtatic-release.rpm
 $ sudo yum install awscli apache2  
-$ sudo yum install php php-common php-opcache php-mcrypt php-cli php-gd php-curl php-mysqlnd
+$ sudo yum -y install php55w php55w-opcache
+$ sudo yum -y install php55w-xml php55w-mcrypt php55w-gd php55w-devel php55w-mysql php55w-intl php55w-mbstring
 ```
 
 Also need to install AWS SDK for PHP
@@ -70,6 +73,11 @@ Put the composer.phar into a directory on your PATH, so you can simply call comp
 ```
 $ sudo mv composer.phar /usr/local/bin/composer 
 ``` 
+
+Run the following in the base directory of your project to install AWS SDK for PHP as a dependency:
+```
+composer require aws/aws-sdk-php
+```
 
 
 
