@@ -50,7 +50,6 @@ $ sudo awk '/temporary password/{print $11}' /var/log/mysqld.log    # 초기 비
 $ mysql -u root -p
 $ SET global validate_password_policy=LOW; # 비밀번호 정책 낮추기
 $ ALTER user 'root'@'localhost' IDENTIFIED BY 'admin123';
-
 ```
 
 Then we install Apache and PHP :
