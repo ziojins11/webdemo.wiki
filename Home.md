@@ -46,9 +46,9 @@ $ sudo systemctl start mysqld
 ```
 
 ```
-$ sudo awk '/temporary password/{print $11}' /var/log/mysqld.log    # 초기 비밀번호 확인
+$ sudo awk '/temporary password/{print $11}' /var/log/mysqld.log    # TO check initial PW
 $ mysql -u root -p
-$ SET global validate_password_policy=LOW; # 비밀번호 정책 낮추기
+$ SET global validate_password_policy=LOW; # Lowering PW Policy
 $ ALTER user 'root'@'localhost' IDENTIFIED BY 'admin123';
 ```
 
