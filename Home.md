@@ -122,7 +122,7 @@ Use a text editor to open "config.php", then change the username and password in
 $db_hostname = "localhost";
 $db_database = "web_demo";
 $db_username = "user";
-$db_password = "admin";
+$db_password = "admin123";
 ```
 
 In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
