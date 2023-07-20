@@ -94,15 +94,15 @@ $ sudo git clone https://github.com/ziojins11/webdemo.git
 $ cd webdemo
 ```
 
-Change the ownership of folder “uploads” to “www-data” so that Apache can upload files to this folder.
+//Change the ownership of folder “uploads” to “www-data” so that Apache can upload files to this folder.
 ```
-$ sudo chown -R www-data:www-data uploads
+//$ sudo chown -R www-data:www-data uploads
 ```
 
 Then we create a MySQL database and a MySQL user for our demo. In this demo, we use “webdemo” as the database name, and “user” as the MySQL username and "admin" as the password.
 
 ```
-$ sudo mysql -u root -psudo
+$ sudo mysql -u root -p
 mysql> CREATE DATABASE web_demo;
 mysql> CREATE USER 'user'@'localhost' IDENTIFIED BY 'admin123';
 mysql> GRANT ALL PRIVILEGES ON web_demo.* TO 'user'@'localhost';
