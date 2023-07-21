@@ -1,6 +1,11 @@
-[ Senario ]
+[ 시나리오 : Senario ]
 
-I would like to build a web application that can be scalable and distribute a large amount of users. I really don’t know how many users I will get so the technical specification is as many as possible. 
+기아 중고차 인증 서비스 웹 서비스를 (3티어 구조) 서비스를 HCloud에서 구축을 하고 싶습니다. 해당 페이지는 아래와 같은 기능을 하였으면 합니다.
+- 유저 로그인/로그아웃 기능을 원합니다. 
+- 인증된 유저는 사진을 업로드 할 수 있습니다. 
+- 웹 페이지는 업로드 한 사진을 볼 수 있습니다. 
+
+I would like to build a 3 tier web application that can be scalable and distribute a large amount of users for Kia Certified Second Hand Car Buy Sell Web service. I really don’t know how many users I will get so the technical specification is as many as possible. 
 
 (1) User authentication (login / logout).
 
@@ -8,8 +13,9 @@ I would like to build a web application that can be scalable and distribute a la
 
 (3) The default page displays the latest N uploaded photos.
 
-*****
+*********************
 
+해당 웹 데모는 아래와 같은 레벨로 구성되어 있습니다.
 In this web demo, we will accomplish this goal through the following levels:
 
 <br/>
