@@ -7,7 +7,7 @@
 
 > I would like to build a 3 tier web application that can be scalable and distribute a large amount of users for Kia Certified Second Hand Car Buy Sell Web service. I really don’t know how many users I will get so the technical specification is as many as possible. 
 
-(1) User authentication (login / logout).
+>(1) User authentication (login / logout).
 
 (2) Authenticated users can upload photos.
 
