@@ -8,9 +8,9 @@ I would like to build a web application that can be scalable and distribute a la
 
 (3) The default page displays the latest N uploaded photos.
 
-***
+*****
 
-In this demo, we will accomplish this goal through the following levels:
+In this web demo, we will accomplish this goal through the following levels:
 
 <br/>
 
@@ -18,7 +18,7 @@ In this demo, we will accomplish this goal through the following levels:
 
 (1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
 
-(2) Dynamically scale the size of your server fleet according to the actual traffic to your web application (HLB).
+(2) Dynamically scale the size of your server fleet according to the actual traffic to your web application (HLB & H53).
 
 /* Off load user uploads to H2O (Object Storage). (TBD) */
 
@@ -130,7 +130,7 @@ In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.ph
 
 
 [ Level 1 ]
-
+Once you've created HCS instances and installed 
 
 
 
