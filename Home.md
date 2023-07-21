@@ -20,15 +20,23 @@ In this web demo, we will accomplish this goal through the following levels:
 
 <br/>
 
+(0 레벨) 하나의 단일 서버에 모든 3티어 구성 요소가 배치된 기본 버전으로, HCS (HCloud Computing Service)를 사용하여 구축되었습니다. 웹 애플리케이션은 PHP로 개발되었으며, 웹 서버로는 Apache를 사용하며, 사용자 업로드 정보를 저장하기 위해 데이터베이스로 MySQL을 사용합니다.
+
+(1 레벨) 레벨 (0)에서 개발한 기본 버전을 기반으로 애플리케이션을 두 개 이상의 서버로 확장합니다 (HCS를 사용하여)
+
+(2 레벨) 웹 애플리케이션의 실제 트래픽에 따라 HCS 서버가 로드밸런싱 되며 H53을 통한 도메인을 설정합니다 (HLB 및 H53을 사용하여).
+
 (0) A basic version with all the components deployed on one single server using HCS (HCloud Computing Service). The web application is developed with PHP, using Apache as the web server, with MySQL as the database to store user upload information.
 
 (1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
 
-(2) Dynamically scale the size of your server fleet according to the actual traffic to your web application (HLB & H53).
+(2) Dynamically load balancing the actual traffic to your web application on HCS server and to apply DNS through H53 service (HLB & H53).
 
-/* Off load user uploads to H2O (Object Storage). (TBD) */
+/*
+Off load user uploads to H2O (Object Storage) ==> (TBD)
 
-/* Implement a cache layer between the web server and the database server. (TBD) */
+Implement a cache layer between the web server and the database server ==> (TBD)
+*/
 
 <br/>
 <br/>
