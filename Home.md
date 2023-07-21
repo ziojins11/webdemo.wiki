@@ -5,7 +5,7 @@
 - 인증된 유저는 사진을 업로드 할 수 있습니다. 
 - 웹 페이지는 업로드 한 사진을 볼 수 있습니다. 
 
-I would like to build a 3 tier web application that can be scalable and distribute a large amount of users for Kia Certified Second Hand Car Buy Sell Web service. I really don’t know how many users I will get so the technical specification is as many as possible. 
+> I would like to build a 3 tier web application that can be scalable and distribute a large amount of users for Kia Certified Second Hand Car Buy Sell Web service. I really don’t know how many users I will get so the technical specification is as many as possible. 
 
 (1) User authentication (login / logout).
 
@@ -34,11 +34,12 @@ In this web demo, we will accomplish this goal through the following levels:
 
 (2) Dynamically load balancing the actual traffic to your web application on HCS server and to apply DNS through H53 service (HLB & H53).
 
-/*
-Off load user uploads to H2O (Object Storage) ==> (TBD)
 
-Implement a cache layer between the web server and the database server ==> (TBD)
-*/
+// Off load user uploads to H2O (Object Storage) ==> (TBD)
+
+// Implement a cache layer between the web server and the database server ==> (TBD)
+
+
 
 <br/>
 <br/>
@@ -46,9 +47,13 @@ Implement a cache layer between the web server and the database server ==> (TBD)
 
 **[ Level 0 ]**
 
-In this level, we will build a basic version with all the components deployed on one single server (HCS). The web application is developed with PHP, using Apache as the HCS web server, with MySQL as the database to store user upload information. I have prepared code here, so you just need to launch an HCS instance, carry out some basic configurations, then deploy the demo code.
+이 레벨에서는 모든 구성 요소가 하나의 단일 서버 (HCS)에 배치된 기본 버전을 구축합니다. 웹 애플리케이션은 PHP로 개발되었으며, HCS 웹 서버로 Apache를 사용하며, 사용자 업로드 정보를 저장하기 위해 데이터베이스로 MySQL을 사용합니다. 여기에 코드를 준비해 두었으니 HCS 인스턴스를 시작하고 기본 구성을 수행한 다음 데모 코드를 배포하기만 하면 됩니다.
 
-Login to your HCloud IaaS Console and navigate to the Cloud Server Console. Launch an HCS instance with an Centos 7.9 AMI. In your security group settings, open port 80 for HTTP and port 22 for SSH access. After the instance becomes “running” and passes health checks, SSH into your HCS instance to setup software dependencies and download the demo code from Github to the default web server folder:
+> In this level, we will build a basic version with all the components deployed on one single server (HCS). The web application is developed with PHP, using Apache as the HCS web server, with MySQL as the database to store user upload information. I have prepared code here, so you just need to launch an HCS instance, carry out some basic configurations, then deploy the demo code.
+
+HCloud IaaS 콘솔에 로그인하고, 클라우드 서버 콘솔로 이동하세요. Centos 7.9 AMI를 사용하여 HCS 인스턴스를 시작하세요. 인스턴스가 "실행 중"이 되고 건강 상태 확인을 통과하면, HCS 인스턴스에 SSH로 접속하여 소프트웨어 종속성을 설정하고, Github에서 데모 코드를 기본 웹 서버 폴더로 다운로드하세요. 자세한 내용은 IaaS 포털 HCS 생성 및 IaaS/PaaS 리소스 접속 문서를 확인하세요.
+
+> Login to your HCloud IaaS Console and navigate to the Cloud Server Console. Launch an HCS instance with an Centos 7.9 AMI. (For AWS, In your security group settings, open port 80 for HTTP and port 22 for SSH access). After the instance becomes “running” and passes health checks, SSH into your HCS instance to setup software dependencies and download the demo code from Github to the default web server folder. For more details, please refer to these documentations (IaaS Portal HCS Creation and IaaS/PaaS Resource Access - Firewall Request/Bastion and DBSafer (SAC/DAC) Usage Guide.
 
 SSH into the instance you've just created.
 
