@@ -158,7 +158,8 @@ $db_password = "admin123";
 웹 브라우저에서 "http://{HCS 인스턴스의 IP 주소}/webdemo/index.php"로 이동합니다. 이제 애플리케이션이 작동하는 것을 확인할 수 있어야 합니다. 이 레벨에서는 HCS 인스턴스를 배포하고 인스턴스를 데이터베이스 서버로 사용하는 방법을 배웠습니다.
 > In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
 
-
+<br/>
+<br/>
 
 [ Level 1 ]
 Once you've created HCS instances and installed 
