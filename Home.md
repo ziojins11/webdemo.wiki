@@ -57,7 +57,8 @@ HCloud IaaS 콘솔에 로그인하고, 클라우드 서버 콘솔로 이동하�
 
 <br/>
 
-SSH into the instance you've just created.
+방금 생성한 HCS 인스턴스로 SSH로 접속하세요.
+> SSH into the HCS instance you've just created.
 
 First of all we install the MySQL database server :
 ```
