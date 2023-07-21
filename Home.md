@@ -26,6 +26,8 @@ In this web demo, we will accomplish this goal through the following levels:
 
 (2 레벨) 웹 애플리케이션의 실제 트래픽에 따라 HCS 서버가 로드밸런싱 되며 H53을 통한 도메인을 설정합니다 (HLB 및 H53을 사용하여).
 
+<br/>
+
 (0) A basic version with all the components deployed on one single server using HCS (HCloud Computing Service). The web application is developed with PHP, using Apache as the web server, with MySQL as the database to store user upload information.
 
 (1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
