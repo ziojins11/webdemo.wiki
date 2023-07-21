@@ -7,16 +7,16 @@
 
 > I would like to build a 3 tier web application that can be scalable and distribute a large amount of users for Kia Certified Second Hand Car Buy Sell Web service. I really don’t know how many users I will get so the technical specification is as many as possible. 
 
->(1) User authentication (login / logout).
+> (1) User authentication (login / logout).
 
-(2) Authenticated users can upload photos.
+> (2) Authenticated users can upload photos.
 
-(3) The default page displays the latest N uploaded photos.
+> (3) The default page displays the latest N uploaded photos.
 
 *********************
 
 해당 웹 데모는 아래와 같은 레벨로 구성되어 있습니다.
-In this web demo, we will accomplish this goal through the following levels:
+> In this web demo, we will accomplish this goal through the following levels:
 
 <br/>
 
@@ -28,11 +28,11 @@ In this web demo, we will accomplish this goal through the following levels:
 
 <br/>
 
-(0) A basic version with all the components deployed on one single server using HCS (HCloud Computing Service). The web application is developed with PHP, using Apache as the web server, with MySQL as the database to store user upload information.
+> (0) A basic version with all the components deployed on one single server using HCS (HCloud Computing Service). The web application is developed with PHP, using Apache as the web server, with MySQL as the database to store user upload information.
 
-(1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
+> (1) Based on the basic version we developed in level (0), scale the application to two or more servers (HCS).
 
-(2) Dynamically load balancing the actual traffic to your web application on HCS server and to apply DNS through H53 service (HLB & H53).
+> (2) Dynamically load balancing the actual traffic to your web application on HCS server and to apply DNS through H53 service (HLB & H53).
 
 
 // Off load user uploads to H2O (Object Storage) ==> (TBD)
@@ -54,6 +54,8 @@ In this web demo, we will accomplish this goal through the following levels:
 HCloud IaaS 콘솔에 로그인하고, 클라우드 서버 콘솔로 이동하세요. Centos 7.9 AMI를 사용하여 HCS 인스턴스를 시작하세요. 인스턴스가 "실행 중"이 되고 건강 상태 확인을 통과하면, HCS 인스턴스에 SSH로 접속하여 소프트웨어 종속성을 설정하고, Github에서 데모 코드를 기본 웹 서버 폴더로 다운로드하세요. 자세한 내용은 IaaS 포털 HCS 생성 및 IaaS/PaaS 리소스 접속 문서를 확인하세요.
 
 > Login to your HCloud IaaS Console and navigate to the Cloud Server Console. Launch an HCS instance with an Centos 7.9 AMI. (For AWS, In your security group settings, open port 80 for HTTP and port 22 for SSH access). After the instance becomes “running” and passes health checks, SSH into your HCS instance to setup software dependencies and download the demo code from Github to the default web server folder. For more details, please refer to these documentations (IaaS Portal HCS Creation and IaaS/PaaS Resource Access - Firewall Request/Bastion and DBSafer (SAC/DAC) Usage Guide.
+
+<br/>
 
 SSH into the instance you've just created.
 
