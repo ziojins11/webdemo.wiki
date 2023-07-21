@@ -104,19 +104,21 @@ composer.phar를 PATH에 있는 디렉토리로 이동하여 어떤 디렉토리
 $ sudo mv composer.phar /usr/local/bin/composer 
 ``` 
 
-Run the following in the base directory of your project to install AWS SDK for PHP as a dependency:
+프로젝트의 기본 디렉토리에서 다음을 실행하여 AWS SDK for PHP를 의존성으로 설치하세요.
+> Run the following in the base directory of your project to install AWS SDK for PHP as a dependency:
 ```
 composer require aws/aws-sdk-php
 ```
 
 
-
-You might need to restart your Apache web server : 
+아파치 웹 서버를 다시 시작합니다
+> You might need to restart your Apache web server : 
 ```
 $ sudo service httpd restart
 ```
 
-Then clone the git repository:
+그런 다음 git 리포지토리를 클론하세요.
+> Then clone the git repository:
 ```
 $ sudo yum install git
 $ cd /var/www/html
@@ -124,12 +126,8 @@ $ sudo git clone https://github.com/ziojins11/webdemo.git
 $ cd webdemo
 ```
 
-//Change the ownership of folder “uploads” to “www-data” so that Apache can upload files to this folder.
-```
-//$ sudo chown -R www-data:www-data uploads
-```
-
-Then we create a MySQL database and a MySQL user for our demo. In this demo, we use “webdemo” as the database name, and “user” as the MySQL username and "admin" as the password.
+그런 다음 데모용으로 MySQL 데이터베이스와 MySQL 사용자를 생성합니다. 이 데모에서는 데이터베이스 이름으로 "webdemo"를 사용하고, MySQL 사용자 이름으로 "user"를 사용하며, 비밀번호로 "admin123"을 사용합니다.
+> Then we create a MySQL database and a MySQL user for our demo. In this demo, we use “webdemo” as the database name, and “user” as the MySQL username and "admin123" as the password.
 
 ```
 $ sudo mysql -u root -p
@@ -139,13 +137,15 @@ mysql> GRANT ALL PRIVILEGES ON web_demo.* TO 'user'@'localhost';
 mysql> quit
 ```
 
-In the code you clone from Github, we have pre-populated some demo data as examples. We use the following command to import the demo data in web_demo.sql to the web_demo database. You need to replace "user" with the username you specified in the previous step. When prompted for a password, use the "admin" you specified in the previous step.
+Github에서 클론한 코드에는 예제로 미리 채워진 데모 데이터가 포함되어 있습니다. 이 데모 데이터를 "web_demo.sql"에서 "web_demo" 데이터베이스로 가져오기 위해 다음 명령을 사용합니다. 이전 단계에서 지정한 사용자 이름인 "user"를 해당 위치에 대체해야 합니다. 비밀번호를 요청받으면 이전 단계에서 지정한 "admin"을 사용하세요.
+> In the code you clone from Github, we have pre-populated some demo data as examples. We use the following command to import the demo data in web_demo.sql to the web_demo database. You need to replace "user" with the username you specified in the previous step. When prompted for a password, use the "admin" you specified in the previous step.
 ```
 $ cd /var/www/html/webdemo
 $ mysql -u user -p < web_demo.sql
 ```
 
-Use a text editor to open "config.php", then change the username and password in config.php, matching the username and password you used in the above-mentioned "CREATE USER" statement.
+텍스트 편집기를 사용하여 "config.php"를 열고, 해당 파일에서 위에서 언급한 "CREATE USER" 문에서 사용한 사용자 이름과 비밀번호와 일치하도록 "config.php"의 사용자 이름과 비밀번호를 변경하세요.
+> Use a text editor to open "config.php", then change the username and password in config.php, matching the username and password you used in the above-mentioned "CREATE USER" statement.
 
 ```
 // Database connection parameters
@@ -155,7 +155,8 @@ $db_username = "user";
 $db_password = "admin123";
 ```
 
-In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
+웹 브라우저에서 "http://{HCS 인스턴스의 IP 주소}/webdemo/index.php"로 이동합니다. 이제 애플리케이션이 작동하는 것을 확인할 수 있어야 합니다. 이 레벨에서는 HCS 인스턴스를 배포하고 인스턴스를 데이터베이스 서버로 사용하는 방법을 배웠습니다.
+> In your browser, browse to "http://{the ip of the HCS instance}/webdemo/index.php. You should be able to see that your application is now working. Overall, in this level, we have discovered how we deploy the HCS instance and use the instance as DB server. 
 
 
 
