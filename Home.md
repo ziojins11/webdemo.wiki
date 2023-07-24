@@ -163,7 +163,20 @@ $db_password = "admin123";
 
 
 [ Level 1 ]
-Once you've created HCS instances and installed 
+
+HCS 인스턴스를 생성하고 해당 인스턴스에 Apache와 PHP를 설치한 후, HLB(로드 밸런서)를 생성하고 HCS 인스턴스를 리스너(target group)에 등록합니다. HCS 웹 서버와 HLB 모두 Apache가 실행 중이므로, HTTP를 사용하여 트래픽을 HLB에 전달합니다. HLB는 이 트래픽을 리스너로 전달합니다. 이때 리스너는 이전에 생성한 HLB에 대한 것입니다. 이 리스너는 HTTP:80로 설정되어 있습니다. 그리고 HLB IP 주소에 바인딩된 H53(DNS 서비스)도 생성합니다.
+
+>Once you've created HCS instances and installed Apache and PHP on your instances, create a HLB and register the HCS instances to the listener (target group). Since we have Apache running on those HCS web servers and HLB, you can use HTTP (forwarding traffic to HTTP:80 to the listener you've set when you've just created HLB. Also create H53 (DNS Service) that is bound to the HLB IP address.
+
+
+브라우저에서 http://{HLB IP}/web-demo/index.php 로 이동해주세요. 여기서 로그인하고 사진을 업로드할 수 있어야 합니다. 이를 수행하는 동안 HCS 인스턴스의 IP 주소가 다시 로그인을 요청받지 않고 표시되어야 합니다. 또한 IP 주소가 변경되더라도 세션 ID가 동일하게 유지되는 것을 확인할 수 있어야 합니다. 이를 통해 세션 공유가 작동하며 데모가 여러 개의 서버에서 작동하는 것을 확인할 수 있습니다.
+
+>In your browser, browser to http://{HLB IP}/web-demo/index.php. You should be able to login and upload photos. While doing this, you should be able to see the IP address of HCS instances without being asked to login again. You should also see the session id remains the same regardless of the changes in the IP address. This proves that session sharing is working, and your demo works on multiple servers.
+
+
+
+
+
 
 
 
