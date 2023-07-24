@@ -93,10 +93,10 @@ $ sudo yum -y install php55w-xml php55w-mcrypt php55w-gd php55w-devel php55w-mys
 AWS SDK for PHP도 설치해야 합니다.
 > Also need to install AWS SDK for PHP
 ```
-sudo php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-sudo php -r "if (hash_file('sha384', 'composer-setup.php') === 'e21205b207c3ff031906575712edab6f13eb0b361f2085f1f1237b7126d785e826a450292b6cfd1d64d92e6563bbde02') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
-sudo php composer-setup.php
-sudo php -r "unlink('composer-setup.php');"
+$ sudo php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+$ sudo php -r "if (hash_file('sha384', 'composer-setup.php') === 'e21205b207c3ff031906575712edab6f13eb0b361f2085f1f1237b7126d785e826a450292b6cfd1d64d92e6563bbde02') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
+$ sudo php composer-setup.php
+$ sudo php -r "unlink('composer-setup.php');"
 ```
 composer.phar를 PATH에 있는 디렉토리로 이동하여 어떤 디렉토리에서든지 간편하게 composer를 호출할 수 있도록 하세요.
 > Put the composer.phar into a directory on your PATH, so you can simply call composer from any directory
@@ -107,7 +107,7 @@ $ sudo mv composer.phar /usr/local/bin/composer
 프로젝트의 기본 디렉토리에서 다음을 실행하여 AWS SDK for PHP를 의존성으로 설치하세요.
 > Run the following in the base directory of your project to install AWS SDK for PHP as a dependency:
 ```
-composer require aws/aws-sdk-php
+$ composer require aws/aws-sdk-php
 ```
 
 
