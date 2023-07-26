@@ -174,7 +174,9 @@ HCS 인스턴스를 생성하고 해당 인스턴스에 Apache와 PHP를 설치�
 >In your browser, browser to http://{HLB IP}/web-demo/index.php. You should be able to login and upload photos. While doing this, you should be able to see the IP address of HCS instances without being asked to login again. You should also see the session id remains the same regardless of the changes in the IP address. This proves that session sharing is working, and your demo works on multiple servers.
 
 
+생성한 HLB 와 연결한 3개의 웹 서버 (variable.tf 에 추가한 HCS 인스턴스)가 ROUNDROBIN 방식으로 잘 작동함을 확인할 수 있습니다. 
 
+![스크린샷 2023-07-26 오전 10 31 02](https://github.com/ziojins11/webdemo/assets/57607580/e239af06-27a4-4da0-b901-8abc11f3153a)
 
 
 
